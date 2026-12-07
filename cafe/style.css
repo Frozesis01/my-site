@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #faf6f1;
+  color: #2b1d14;
+}
+
+.hero {
+  background-color: #4a2f1e;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin: 0 0 12px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 0 0 28px;
+}
+
+.button {
+  display: inline-block;
+  background-color: #e8a64c;
+  color: #2b1d14;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h2 {
+  margin-top: 40px;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.item {
+  flex: 1 1 200px;
+  background-color: white;
+  border-radius: 12px;
+  padding: 8px 20px 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.price {
+  font-weight: bold;
+  color: #b5651d;
+}
+
+.contacts {
+  line-height: 1.8;
+}
